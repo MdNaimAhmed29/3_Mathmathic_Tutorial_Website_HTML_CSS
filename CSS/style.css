@@ -1,0 +1,71 @@
+
+body {
+    
+    background-image: url("images/websiteBG.jpg");
+    background-size: cover;        /* Make image full screen */
+    background-repeat: no-repeat;  /* Prevent repeating */
+    background-position: center;  /* Center the image */
+    min-height: 100vh;
+}
+
+
+#container {
+    width: 1450px;
+    margin: 0 auto;
+}
+
+#header{
+    
+    height: 100px;
+    padding: 10px 0;
+}
+
+#websitetitle{
+    
+    float: left;
+}
+
+h1 a{
+    
+    font-family:cursive;
+    font-size: 50px;
+    font-weight: 100;
+    color: lime;
+    text-decoration: none;
+    
+}
+
+#searchBox{
+    
+    float: right;
+    width: 400px;
+    height: 60px;
+    padding: 20px 20px 0 20px;
+    margin-top: 25px
+}
+
+.text{
+    
+    float: left;
+    width: 270px;
+    padding: 7px;
+    font-size: 15px;
+    border-radius: 8px;
+    background: white url(images/search.png) right center no-repeat;
+}
+
+.submit{
+    
+    font-family: cursive;
+    font-size: 15px;
+    float: right;
+    padding: 5px;
+    font-weight: bold;
+    border-radius: 10px;
+    background: chartreuse;
+}
+
+.class{
+    
+    clear: both;
+}
